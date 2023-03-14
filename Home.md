@@ -13,4 +13,4 @@ JSGAddon is about managing JSG's stuff with commands such as Stargates, Rings, B
 
 * Design tweaks are welcome across Wiki and CurseForge. 
 
-# Discord (Nexusatko#0076)
+> Discord (Nexusatko#0076)
