@@ -4,10 +4,10 @@ JSGAddon is about managing JSG's stuff with commands such as Stargates, Rings, B
 
 
 //TODO 
-> Rings control and stuff
-> Beamer control and stuff
-> Energy control and stuff 
-> Interface for managing Ancient connected devices. 
+*  Rings control and stuff
+* Beamer control and stuff
+* Energy control and stuff 
+* Interface for managing Ancient connected devices. 
 
 
 
