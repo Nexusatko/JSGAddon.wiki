@@ -1,6 +1,6 @@
 # AddAddress
 | Usage
-> /addaddress [<name>] [player-name]
+> /addaddress [name] [player-name]
 
 | Description
 > Creates a file (if it does not exist) in path /config/jsgaddon/playerlist.json and inserts nearest Stargate's address in all symbol types (MW, PG, UNI).
@@ -9,7 +9,7 @@
 
 # Beam
 | Usage
-> /beam [<name>] [player-name}
+> /beam [name] [player-name}
 
 | Description
 > Command-based imitation of Asgard Beaming technology.
@@ -18,7 +18,7 @@
 
 # CheckAddress
 | Usage
-> /checkaddress [<name>] [player-name]
+> /checkaddress [name] [player-name]
 
 | Description
 > Checks a Stargate by its name from addresslist.json. The layout of information: 
@@ -26,7 +26,7 @@
 
 # GateControl
 | Usage
-> /gate [<subcategory>] [<argument>] [player-name]
+> /gate [subcategory] [argument] [player-name]
 
 | Usage - Categories
 > energy, gen, iris
@@ -52,7 +52,7 @@
  
 # Nox
 | Usage
-> /nox [<name>] [player-name]
+> /nox [name] [player-name]
 
 | Description
 > Starts a dialing sequence with any type of gate you're standing by. Stargate doesn't need to have a DHD, but if it does, it'll check for Glyph crystal. If you dial a non-group other dimension/type address with no glyph crystal present but a DHD, then it'll 100% fail. 
